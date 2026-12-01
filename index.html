@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maven December 2026 Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a founder's monthly briefing: answer his question, show the December plan, then the evidence.
+IDEA: a study-abroad flight plan: a dotted route runs behind the hero, and December is laid out as a departure calendar.
+PICTURE: the December calendar, each video a coloured chip you can hover for its reason.
+COLOUR and TYPE: Maven red leads, deep brown ink, the TTA red-to-violet gradient as the one accent; Poppins with italic notes.
+LAYOUT: sticky menu, response then plan then evidence, content up to 1180px, tables stack and the calendar becomes a list on phones. */
+:root{color-scheme:light dark;
+--red:#b5262a;--red2:#7d1418;--brown:#2e2321;--violet:#5b12b8;--grad:linear-gradient(115deg,#d10032,#7a0090 55%,#3a00c9);
+--bg:light-dark(#ffffff,#15100e);--soft:light-dark(#f8f3f2,#211917);--ink:light-dark(#2e2321,#f3ecea);
+--muted:light-dark(#6e5e5a,#bdafab);--line:light-dark(#ebe1df,#3a2f2c);--card:light-dark(#ffffff,#1c1614);
+--bar:light-dark(#d8ccc9,#4c403d);--good:light-dark(#1f7a4d,#5fd39a);--shadow:0 10px 30px light-dark(rgba(46,35,33,.10),rgba(0,0,0,.45));
+--c-in:light-dark(#efe4e2,#3a2c2a);--c-chk:light-dark(#fff0cf,#4a3a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:light-dark(#d9a5a7,#7a4a4c);text-underline-offset:3px}a:hover{color:var(--red)}
+.wrap{max-width:1180px;margin:0 auto;position:relative}
+.band{padding:clamp(36px,5.5vw,80px) max(5vw,16px)}
+.soft{background:var(--soft)}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;margin:0 0 16px;font-weight:800;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(26px,3.1vw,38px);line-height:1.1;margin:0 0 12px;font-weight:700;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;margin:0 0 8px;font-weight:600}
+.lead{font-size:17px;max-width:68ch;color:var(--muted);margin:0 0 28px}
+.note{font-size:13px;color:var(--muted);font-style:italic}
+.kick{display:inline-block;font-size:13px;font-weight:600;color:var(--red);margin-bottom:6px}
+header.top{position:relative;color:#fff;background:radial-gradient(1200px 500px at 85% -10%,#d33a3e 0,transparent 60%),linear-gradient(160deg,var(--red) 0%,#a21f23 55%,var(--red2) 100%);overflow:hidden}
+header.top .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(22px,4vw,60px);align-items:center;z-index:1}
+.route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+.route path{fill:none;stroke:#ffd9da;stroke-width:2;stroke-dasharray:4 10;animation:fly 40s linear infinite}
+@keyframes fly{to{stroke-dashoffset:-560}}
+.logo{width:min(370px,100%);display:block;margin-bottom:30px}
+header.top .lead{color:#ffe7e6}
+.for{font-style:italic;font-size:14px;color:#ffd2d1;margin:0}
+.hero{background:var(--card);color:var(--ink);border-radius:18px;padding:24px;box-shadow:0 24px 60px rgba(40,0,0,.35)}
+.hero .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.tile{background:var(--soft);border-radius:12px;padding:14px;transition:transform .2s}
+.tile:hover{transform:translateY(-2px)}
+.tile b{display:block;font-size:clamp(22px,2.4vw,30px);line-height:1.1;font-weight:800}
+.tile>span{font-size:13px;color:var(--muted)}.tile b span{font:inherit;color:inherit}
+nav.menu{position:sticky;top:0;z-index:20;background:light-dark(rgba(46,35,33,.96),rgba(14,10,9,.96));backdrop-filter:blur(8px);color:#fff}
+nav.menu .wrap{display:flex;gap:2px;overflow-x:auto;padding:0 max(5vw,16px);scrollbar-width:none}
+nav.menu a{flex:none;text-decoration:none;padding:15px 12px;font-size:14px;font-weight:500;color:#e9dedb;position:relative}
+nav.menu a::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:3px;border-radius:3px;background:var(--grad);transform:scaleX(0);transition:transform .25s}
+nav.menu a:hover::after,nav.menu a.on::after,nav.menu a:focus-visible::after{transform:scaleX(1)}
+nav.menu a.on{color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:light-dark(#e2cfcc,#4a3b38)}
+.card p{margin:0 0 8px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 30px}
+.kpi{position:relative;overflow:hidden}
+.kpi::before{content:"";position:absolute;inset:auto -30% -60% auto;width:140px;height:140px;border-radius:50%;background:var(--grad);opacity:.07;transition:transform .4s,opacity .4s}
+.kpi:hover::before{transform:scale(1.5);opacity:.13}
+.kpi .k{font-size:13px;color:var(--muted)}
+.kpi b{display:block;font-size:clamp(26px,2.8vw,36px);line-height:1.15;font-weight:700;margin:4px 0}
+.chg{font-weight:600;font-size:13px;padding:1px 8px;border-radius:99px}
+.dn{color:var(--red);background:light-dark(#fbe7e7,#3a1617)}.up{color:var(--good);background:light-dark(#e3f4ea,#12301f)}
+.big{font-size:clamp(28px,3.4vw,42px);font-weight:800;line-height:1.05;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.6vw,28px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+/* response */
+.resp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.resp .card{border-top:0;position:relative;overflow:hidden}
+.resp .card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--bar)}
+.resp .card.say::before{background:var(--grad)}.resp .card.data::before{background:var(--red)}
+.quote{font-size:18px;font-style:italic;line-height:1.5;margin:6px 0 10px}
+.split{display:grid;gap:12px;margin:12px 0}
+.split .lab{display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px}
+.stack-bar{display:flex;height:30px;border-radius:9px;overflow:hidden;background:var(--soft)}
+.seg{height:100%;width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1),filter .2s}
+.seg.d{background:var(--grad)}.seg.o{background:var(--bar)}
+.seg:hover,.seg:focus-visible{filter:brightness(1.08) saturate(1.15);outline:none}
+/* calendar */
+.plan-hero{background:linear-gradient(180deg,var(--soft),var(--bg))}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:8px 0 10px}
+.cal .dh{font-size:12px;font-weight:600;color:var(--muted);text-align:center;padding-bottom:2px}
+.day{min-height:116px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px;transition:border-color .2s}
+.day.empty{background:transparent;border-style:dashed;opacity:.5}
+.day.sun{background:light-dark(#fbf7ff,#1f1828)}
+.day .dn2{font-size:12px;font-weight:600;color:var(--muted)}
+.chip{all:unset;cursor:pointer;display:block;font-size:12px;line-height:1.35;padding:7px 8px;border-radius:9px;transition:transform .2s,box-shadow .2s}
+.chip:hover,.chip:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow)}
+.chip:focus-visible{outline:2px solid var(--violet)}
+.c-in{background:var(--c-in)}.c-add{background:var(--grad);color:#fff}.c-chk{background:var(--c-chk);color:light-dark(#5b3a00,#ffe2a8)}
+.c-chg{background:light-dark(#fde3e3,#4a1d1e);color:light-dark(#7d1418,#ffb3b5)}
+.dim .chip{opacity:.25}.dim .chip.hit{opacity:1}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:4px 0 6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.chips button,.seg-btns button{font:500 13px Poppins,sans-serif;cursor:pointer;min-height:40px}
+.chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:99px;transition:background .2s,color .2s,border-color .2s}
+.chips button[aria-pressed=true]{background:var(--brown);color:#fff;border-color:var(--brown)}
+.chips button:hover{border-color:var(--red)}
+.chips button:focus-visible,.seg-btns button:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.seg-btns{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg-btns button{border:0;background:none;color:var(--muted);padding:8px 14px;border-radius:99px}
+.seg-btns button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.detail{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:14px 18px;min-height:76px}
+.changes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.change .what{font-size:13px;font-weight:600;color:var(--red);margin-bottom:4px}
+.change .why{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px;transition:background .25s}
+.change:hover .why{background:light-dark(#f4ecfb,#2a1f36)}
+/* bars */
+.bars{display:grid;gap:6px;margin:12px 0}
+.row{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px;padding:6px 8px;margin:0 -8px;border-radius:10px;transition:background .2s;cursor:default}
+.row:hover,.row:focus-visible{background:light-dark(#fbf5f4,#251c1a);outline:none}
+.row:hover .fill,.row:focus-visible .fill{filter:brightness(1.07) saturate(1.2)}
+.tracks{display:grid;gap:4px}
+.track{height:14px;background:var(--soft);border-radius:7px;overflow:hidden}
+.track.tall{height:22px}
+.fill{height:100%;width:0;border-radius:7px;background:var(--bar);transition:width 1s cubic-bezier(.2,.8,.2,1),filter .2s}
+.fill.r{background:var(--red)}.fill.g{background:var(--grad)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-weight:500;font-size:13px;line-height:18px}
+#tip{position:fixed;z-index:50;pointer-events:none;background:#2e2321;color:#fff;font-size:13px;line-height:1.45;padding:9px 12px;border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:280px;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s}
+#tip.on{opacity:1;transform:none}
+.time{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:24px 0 10px;position:relative}
+.time::before{content:"";position:absolute;left:8px;right:8px;top:19px;height:3px;background:repeating-linear-gradient(90deg,var(--bar) 0 8px,transparent 8px 14px)}
+.ev{all:unset;position:relative;cursor:pointer;padding:0 8px 6px 0;display:block}
+.ev .dot{width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--bar);margin:12px 0;transition:transform .2s,border-color .2s}
+.ev.hot .dot{border-color:var(--red);background:var(--red)}
+.ev:hover .dot,.ev[aria-pressed=true] .dot,.ev:focus-visible .dot{transform:scale(1.35);border-color:var(--violet)}
+.ev b{display:block;font-size:15px}.ev span{font-size:13px;color:var(--muted)}.ev[aria-pressed=true] b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--soft)}
+tbody tr{transition:background .2s}tbody tr:hover{background:light-dark(#fbf5f4,#241b19)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
+details.more{margin-top:18px}details.more summary{cursor:pointer;font-weight:600;padding:10px 0}
+ul.clean{margin:8px 0 0;padding-left:20px}ul.clean li{margin:5px 0}
+.check{padding:0;margin:8px 0 0}
+.check li{list-style:none;margin:8px 0;padding-left:30px;position:relative;cursor:pointer;user-select:none}
+.check li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border:2px solid var(--violet);border-radius:5px}
+.check li.done{color:var(--muted);text-decoration:line-through}
+.check li.done::before{background:var(--violet) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8l3 3 7-7' stroke='white' stroke-width='2.4' fill='none'/%3E%3C/svg%3E") center/12px no-repeat}
+.reason .fix{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px;transition:background .25s}
+.reason:hover .fix{background:light-dark(#f4ecfb,#2a1f36)}
+.n0{font-size:13px;font-weight:600;color:var(--red)}
+.foot{background:var(--brown);color:#e8dcd9;font-size:14px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.ttabox{background:#fff;border-radius:14px;padding:10px 14px}.ttabox img{width:190px;display:block}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+.divider{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:14px;font-weight:600;margin:0 0 6px}
+.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+@media(max-width:900px){header.top .wrap,.grid2{grid-template-columns:minmax(0,1fr)}.grid3,.resp,.changes{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.time{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:6px}.time::before{display:none}
+.cal{grid-template-columns:minmax(0,1fr)}.cal .dh,.day.empty,.day.none{display:none}.day{min-height:0;flex-direction:row;align-items:flex-start}.day .dn2{width:4.8em;flex:none;padding-top:7px}.day .list{flex:1;display:grid;gap:6px}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto}.row>.tracks,.row>.track{grid-column:1/-1;grid-row:2}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(7.5em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:600;font-size:12px;color:var(--muted)}.stack td:empty{display:none}.foot .wrap{grid-template-columns:minmax(0,1fr)}.hero .tiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+<header class="top band">
+<svg class="route" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 520 C 260 380, 420 600, 640 380 S 1000 120, 1260 60"/><path d="M-40 140 C 220 60, 500 220, 760 120 S 1080 40, 1260 180" style="opacity:.5"/></svg>
+<div class="wrap">
+<div>
+<img class="logo" src="data:image/webp;base64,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" alt="Maven Consulting Services">
+<h1>December 2026: lean into dMAT season, and get every other video found</h1>
+<p class="lead">Our response to your message and the AEO report, the December plan, and the October and November evidence behind it.</p>
+<p class="for">Prepared for Rajshekar Tubachi, Founder, Maven Consulting Services · by The Three Amigos · 1 December 2026</p>
+</div>
+<div class="hero">
+<h3 style="margin:0">December targets, set to beat November</h3>
+<p class="note" style="margin:2px 0 0">Monthly totals, scaled from November's daily rate to December's 31 days.</p>
+<div class="tiles" id="heroTiles"></div>
+</div>
+</div>
+</header>
+<nav class="menu" aria-label="Sections"><div class="wrap">
+<a href="#response">Our response</a><a href="#december">December plan</a><a href="#months">October vs November</a><a href="#dmat">dMAT</a><a href="#others">Other content</a><a href="#germany">Germany reach</a><a href="#scholar">Scholarships</a><a href="#rivals">Competitors</a>
+</div></nav>
+<section class="band" id="response"><div class="wrap">
+<span class="kick">Your message</span>
+<h2>Is the channel dependent on dMAT? Partly, and the fix is reach</h2>
+<p class="lead">dMAT is the channel's strongest topic whenever there is a dMAT event, and December is one. The data also shows that the other videos did not fail. They grew, but too few students find them.</p>
+<div class="resp">
+<div class="card say reveal"><h3>What you told us</h3><p class="quote">"Until dMAT comes into the picture, nothing works in our favour."</p><p>You asked us to rework the structure so that December performs better than November.</p></div>
+<div class="card data reveal"><h3>What the data shows</h3>
+<div class="split" id="respBars"></div>
+<ul class="clean" style="font-size:15px">
+<li>dMAT was 35% of October's views but 16% of November's, after the exam and results were over.</li>
+<li>Other videos grew 6.5% per day. Two ranking videos brought 25 of November's 70 subscribers.</li>
+<li>Scholarship videos have the best click-through rate on the channel.</li>
+</ul>
+</div>
+<div class="card reveal"><h3>What we will do</h3>
+<ul class="clean" style="font-size:15px">
+<li><b>Lean into dMAT season:</b> two Sunday dMAT videos and a Shorts countdown before the 4 January registration deadline.</li>
+<li><b>Get other videos found:</b> playlists, end screens and Shorts that link to long videos. These sent fewer than 140 views in November.</li>
+<li><b>Keep the formats that work:</b> rankings, scholarships and honest "should you" topics.</li>
+<li><b>Measure it:</b> clear December targets against November, shown at the top of this page.</li>
+</ul>
+</div>
+</div>
+</div></section>
+<section class="band plan-hero" id="december"><div class="wrap">
+<span class="kick">The plan</span>
+<h2>December at a glance: 15 videos, two of them dMAT Sundays</h2>
+<p class="lead">The 13 agreed videos stay on Maven's Monday, Wednesday and Friday schedule. We suggest two Sunday dMAT videos, one at the start of the month and one before the 4 January deadline. Hover over or select any video to see why it is there.</p>
+<div class="legend"><span><i style="background:var(--grad)"></i>Suggested addition</span><span><i style="background:var(--c-chg);border:1px solid #e9b2b4"></i>Changed from the original plan</span><span><i style="background:var(--c-chk)"></i>Follow-up opportunity</span><span><i style="background:var(--c-in)"></i>As planned</span></div>
+<div class="chips" role="group" aria-label="Highlight videos" id="chips"></div>
+<div class="cal" id="cal"></div>
+<div class="detail" id="detail" aria-live="polite"></div>
+<h3 style="margin-top:34px;font-size:22px">The key changes, and why</h3>
+<div class="changes" id="changes"></div>
+<details class="more"><summary>See the full December schedule as a table</summary><div class="scroll"><table class="stack" id="plan"></table></div></details>
+<div class="grid2" style="margin-top:24px">
+<div class="card">
+<h3>What we need from Maven's team</h3>
+<p class="note" style="margin:0">Select an item to mark it done while you review.</p>
+<ul class="check" id="actions">
+<li tabindex="0">Confirm the dMAT trainer for a podcast recording before Sunday 6 December</li>
+<li tabindex="0">Create playlists: Germany 2027 and dMAT, Scholarships, Country rankings, Visa and policy news</li>
+<li tabindex="0">Add end screens to every long video, pointing to the next video in its playlist</li>
+<li tabindex="0">Add a related-video link and a pinned comment to every Short</li>
+<li tabindex="0">Run one thumbnail test a week with genuinely different designs</li>
+<li tabindex="0">Confirm whether the 25 December video goes out on Christmas Day</li>
+</ul>
+</div>
+<div class="card">
+<h3>How we will track December</h3>
+<ul class="clean">
+<li>Views per day against November's 1,709.</li>
+<li>Views from end screens and playlists, aiming to pass 1,000 for the month.</li>
+<li>Search views for dMAT preparation terms after the 6 December walkthrough.</li>
+<li>The last week of December is usually quieter, so the strongest videos sit in the first three weeks.</li>
+</ul>
+</div>
+</div>
+</div></section>
+<section class="band" id="months"><div class="wrap">
+<div class="divider">The evidence</div>
+<h2>October vs November: viewing time held steady</h2>
+<p class="lead">Views and subscribers fell, but people watched for just as long each day. The drop is in reach, not in how good the videos are.</p>
+<div class="kpis" id="kpis"></div>
+<div class="grid2">
+<div class="card reveal">
+<h3>Where views came from</h3>
+<p class="note">Search lost about 8,400 views, around two thirds of the fall. End screens, playlists and related Shorts sent fewer than 140 views a month.</p>
+<div class="legend"><span><i style="background:var(--bar)"></i>October</span><span><i style="background:var(--red)"></i>November</span></div>
+<div class="bars" id="traffic"></div>
+</div>
+<div class="card reveal">
+<h3>What worked, what didn't</h3>
+<p style="font-weight:600;margin:10px 0 2px">Worked</p>
+<ul class="clean">
+<li><a href="https://www.youtube.com/watch?v=hmJZQ6Pl_-s" target="_blank" rel="noopener">Top 5 Countries in Europe Where Your Master's Gets You a Job</a> and <a href="https://www.youtube.com/watch?v=RGrCluJNs9w" target="_blank" rel="noopener">The 10 Best Countries for Indian Students in 2027</a>: 25 of November's 70 subscribers.</li>
+<li>dMAT around real events: the <a href="https://www.youtube.com/watch?v=dN7uJxAkBuA" target="_blank" rel="noopener">registration Short</a> and <a href="https://www.youtube.com/watch?v=_ZAwr93tmFI" target="_blank" rel="noopener">The dMAT You Took Might Not Be the One Your University Wants</a> added 42 subscribers in October.</li>
+<li>Scholarships: the highest click-through rate of any topic in both months.</li>
+</ul>
+<p style="font-weight:600;margin:14px 0 2px">Didn't work</p>
+<ul class="clean">
+<li>November's five dMAT uploads drew fewer views between them than October's two.</li>
+<li>Broad "the world is changing" titles: The West Is Shutting Doors reached 16,700 impressions at a 1.42% click-through rate.</li>
+<li>Shorts as trailers: watched, but they rarely sent viewers on to the long video.</li>
+</ul>
+</div>
+</div>
+<p class="note">Sources: YouTube Studio exports (Content and Traffic source) for 1–31 October and 1–29 November 2026, and the AEO team's report of 1 December. Changes are compared per day.</p>
+</div></section>
+<section class="band soft" id="dmat"><div class="wrap">
+<h2>dMAT deserves priority in December, as exam preparation rather than news</h2>
+<p class="lead">dMAT works when there is a dMAT event. December is the preparation window for the 16 January exam, students are searching for preparation help, and competitors have started publishing it.</p>
+<p class="note">Select a date on the timeline.</p>
+<div class="time" id="timeline"></div>
+<div class="detail" id="evbox" aria-live="polite"></div>
+<div class="grid3" style="margin-top:22px">
+<div class="card reveal"><div class="big">45% → 26%</div><h3>Season</h3><p>dMAT's share of named search terms. October was boosted by "dmat result" searches after results came out. Interest returns as the January exam nears.</p></div>
+<div class="card reveal"><div class="big">"preparation"</div><h3>Demand</h3><p>November's dMAT searches moved from results to <i>dmat exam preparation</i>, <i>dmat exam preparation 2027</i> and <i>dmat exam review</i>. Students want help to pass, not more dates.</p></div>
+<div class="card reveal"><div class="big">2 rivals</div><h3>Competitors</h3><p>LeapScholar posted a 20-minute "Taking the dMAT Test in January?" video on 29 November, and YMGrad has a 30-minute dMAT course. Without Maven's own guide, those searches go to them.</p></div>
+</div>
+</div></section>
+<section class="band" id="others"><div class="wrap">
+<h2>Why other videos underperform: four fixable reasons</h2>
+<p class="lead">Other topics did not fail: non-dMAT views grew per day in November. They are held back by how they are found, linked and packaged.</p>
+<div class="grid2">
+<div class="card reason reveal"><span class="n0">Reach</span><h3>Fewer people saw the thumbnails</h3><p>Impressions fell 16.2% (326,924 to 274,105) and click-through slipped from 4.9% to 4.5%. Together these explain almost all of the fall in views.</p><div class="fix"><b>Fix:</b> titles that use the words students search for, and real thumbnail tests.</div></div>
+<div class="card reason reveal"><span class="n0">Linking</span><h3>Videos don't lead to the next video</h3><p>In November, end screens sent 26 views, playlists 89 and related Shorts 23. Viewers who finish a video are rarely shown another Maven video.</p><div class="fix"><b>Fix:</b> playlists, end screens on every long video, and a related-video link and pinned comment on every Short.</div></div>
+<div class="card reason reveal"><span class="n0">Packaging</span><h3>Thumbnails have never really been tested</h3><p>Five A/B tests finished with no clear winner. Their variants changed the title, or only a "2027" badge or background. Consequence wording ("miss", "lose a year") edged ahead on deadline topics, and plain search-style titles held up best on rankings.</p><div class="fix"><b>Fix:</b> test genuinely different thumbnails: a face with emotion, a large number, or a short claim.</div></div>
+<div class="card reason reveal"><span class="n0">Focus</span><h3>Topics are spread across too many countries</h3><p>November's uploads covered about ten destinations, while searches cluster on Germany, scholarships, and Poland and Taiwan.</p><div class="fix"><b>Fix:</b> anchor each month in the Germany pathway, scholarships and rankings, with policy news kept to stories that clearly affect Indian students.</div></div>
+</div>
+<div class="card reveal" style="margin-top:18px">
+<h3>Click-through rate by topic</h3>
+<div class="legend"><span><i style="background:var(--bar)"></i>October</span><span><i style="background:var(--grad)"></i>November</span></div>
+<div class="bars" id="ctr"></div>
+<p class="note">Every video with that topic in its title, including Shorts and older videos, weighted by impressions.</p>
+</div>
+</div></section>
+<section class="band soft" id="germany"><div class="wrap">
+<h2>Grow from dMAT into the whole Germany pathway</h2>
+<p class="lead">Students who search for dMAT are students heading to Germany. They also search for German universities by name, and Maven has no long videos on those yet, only testimonial Shorts.</p>
+<div class="grid2">
+<div class="card reveal">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h3 style="margin:0">What students searched for</h3><div class="seg-btns" role="group" aria-label="Month"><button type="button" data-m="0" aria-pressed="false">October</button><button type="button" data-m="1" aria-pressed="true">November</button></div></div>
+<div class="bars" id="clusters"></div>
+<p class="note">Share of named search terms. YouTube names only the larger terms: 6,243 of October's 30,873 search views and 3,051 of November's 22,424.</p>
+</div>
+<div class="card reveal">
+<h3>How to reach more of them</h3>
+<ul class="clean">
+<li><b>A "Germany 2027" playlist</b> joining dMAT, APS, uni-assist, visa and refusal videos, so one search leads to many views.</li>
+<li><b>University videos</b> for names students already search: TU Dresden, BTU Cottbus, KIT, University of Stuttgart and SRH Berlin. Suggested for January.</li>
+<li><b>dMAT for each intake:</b> the January exam serves Winter 2027/28 applicants, and the March exam is the last safe slot for Summer 2028. One walkthrough serves both.</li>
+<li><b>Shorts with a clear next step:</b> each Germany Short points to its long-form guide.</li>
+</ul>
+</div>
+</div>
+</div></section>
+<section class="band" id="scholar"><div class="wrap">
+<h2>Scholarships: strong demand, but only when a deadline is near</h2>
+<p class="lead">Scholarship videos have the channel's best click-through rate, and students search for them well beyond Maven's channel. Demand follows deadlines, so we checked each scheme's dates before suggesting it.</p>
+<div class="grid3">
+<div class="card reveal"><div class="big">7.4% · 6.5%</div><h3>Click-through rate</h3><p>Scholarship titles in October and November, against 4.7% and 4.3% for all long videos.</p></div>
+<div class="card reveal"><div class="big">#1 term</div><h3>Search</h3><p>"dsu scholarship italy" was the single most-searched term into the channel in November. Scholarships held 19% of named search terms in both months.</p></div>
+<div class="card reveal"><div class="big">17K in 12 days</div><h3>Beyond Maven</h3><p>An Erasmus Mundus 2027 explainer on another channel reached 17K views in 12 days, and an application tutorial 14K in a month.</p></div>
+</div>
+<div class="scroll" style="margin-top:20px"><table class="stack">
+<thead><tr><th>Scholarship</th><th>Where it stands in December</th><th>Our view</th></tr></thead>
+<tbody>
+<tr><td>Politecnico di Milano merit scholarships</td><td>Early Bird applicants can submit the scholarship form until 15 December</td><td>In the plan on 2 December</td></tr>
+<tr><td>Erasmus Mundus Joint Masters 2027–29</td><td>Most programmes close between 10 and 27 January 2027</td><td>Two or three Shorts on the January deadlines, linking to the 12 October Erasmus video</td></tr>
+<tr><td>Eiffel Excellence (France)</td><td>Campus France closes on 6 January, but universities set earlier internal deadlines, many in November and December</td><td>Too late for most students. Plan for September 2027</td></tr>
+<tr><td>DSU regional scholarships (Italy)</td><td>2027/28 calls are expected from June 2027</td><td>Refresh the DSU video, the channel's top search term, in May</td></tr>
+<tr><td>Chevening (UK)</td><td>The essay season is over: "chevening scholarship essays" searches peaked in October</td><td>Revisit when the next round opens</td></tr>
+</tbody>
+</table></div>
+<p class="note">Dates from Politecnico di Milano, Campus France and published programme calls, checked on 1 December 2026, and re-checked before scripting.</p>
+</div></section>
+<section class="band soft" id="rivals"><div class="wrap">
+<h2>Competitors: Maven converts viewers at the rate of channels ten times its size</h2>
+<p class="lead">The large channels have 10 to 20 times Maven's subscribers, so raw totals say little. Measured per viewer, Maven turns views into subscribers at a rate close to Murrad on Run and ahead of YMGrad and LeapScholar. The gap is reach, which is what December's plan works on.</p>
+<div class="card reveal" style="margin-bottom:18px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h3 style="margin:0" id="rivalTitle">New subscribers per 1,000 views, last 30 days</h3><div class="seg-btns" role="group" aria-label="Measure"><button type="button" data-c="conv" aria-pressed="true">Subscriber conversion</button><button type="button" data-c="pace" aria-pressed="false">Upload pace</button><button type="button" data-c="reach" aria-pressed="false">Views per subscriber</button></div></div>
+<div class="bars" id="rivalBars"></div>
+<p class="note" id="rivalNote"></p>
+</div>
+<div class="grid3">
+<div class="card reveal"><h3>Honest "should you" videos</h3><p>Murrad on Run: "Should You Study Abroad in 2027?" (192K views) and "Who Should Not Move Abroad in 2027" (109K in a month).</p><p><b>For Maven:</b> "Who Asia Is NOT For" on 7 December.</p></div>
+<div class="card reveal"><h3>Rankings on jobs, cost and ROI</h3><p>Murrad's "European Universities with Lowest Tuition Fee – Highest ROI" has 115K views. YMGrad's "Top 5 Countries to Study Abroad (2027)" reached 28K in two weeks.</p><p><b>For Maven:</b> Top 5 Europe jobs and Cheapest Europe, framed on return on investment.</p></div>
+<div class="card reveal"><h3>Fast policy news with a clear stake</h3><p>YMGrad's "D/S Rule to Continue" has 43K views. Two channels are covering Ireland's 2027 changes.</p><p><b>For Maven:</b> the US ruling on 18 December, told as "what it means for Fall 2027". Ireland 2027 to be checked for January.</p></div>
+</div>
+<details class="more"><summary>See channel sizes (Social Blade, last 30 days)</summary><div class="scroll"><table class="stack" id="rivalTable"></table></div></details>
+</div></section>
+<footer class="foot band"><div class="wrap">
+<div><p style="margin:0 0 6px"><b>Prepared by The Three Amigos</b> for Maven Consulting Services' internal team. Not for public distribution.</p>
+<p class="note" style="color:#bfb1ad;margin:0">Revenue is left out while the October and November figures are reconciled. Channel figures are from YouTube Studio; competitor figures are Social Blade estimates.</p></div>
+<div class="ttabox"><img src="data:image/webp;base64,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" alt="The Three Amigos"></div>
+</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fmt=n=>n.toLocaleString('en-IN');
+const esc=x=>String(x).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const pct=(a,b)=>{const c=(b-a)/a*100;return (c>0?'+':'−')+Math.abs(c).toFixed(0)+'%'};
+/* tooltip */
+const tip=$('#tip');
+const showTip=(el,x,y)=>{tip.innerHTML=el.dataset.tip;tip.classList.add('on');const r=tip.getBoundingClientRect();let L=x+14,T=y+14;if(L+r.width>innerWidth-8)L=x-r.width-14;if(T+r.height>innerHeight-8)T=y-r.height-14;tip.style.left=L+'px';tip.style.top=T+'px'};
+document.addEventListener('mousemove',e=>{const el=e.target.closest('[data-tip]');if(el)showTip(el,e.clientX,e.clientY);else tip.classList.remove('on')});
+document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();showTip(el,r.left+20,r.bottom-6)}});
+document.addEventListener('focusout',()=>tip.classList.remove('on'));
+addEventListener('scroll',()=>tip.classList.remove('on'),{passive:true});
+/* animation helpers */
+const grow=root=>{for(const f of root.querySelectorAll('[data-w]'))f.style.width=f.dataset.w+'%'};
+const later=el=>requestAnimationFrame(()=>requestAnimationFrame(()=>grow(el)));
+const countUp=root=>{for(const c of root.querySelectorAll('[data-to]')){if(c.dataset.done)continue;c.dataset.done=1;const to=+c.dataset.to,dec=+(c.dataset.dec||0),t0=performance.now();const step=t=>{const p=Math.min((t-t0)/900,1),v=to*(1-Math.pow(1-p,3));c.textContent=dec?v.toFixed(dec):fmt(Math.round(v));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}};
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');grow(e.target);countUp(e.target);io.unobserve(e.target)}},{threshold:.12});
+/* hero target tiles */
+const g=[["Views",53000,"November 49,566"],["Net subscribers",75,"November 70"],["Watch hours",672,"November 628.5"],["Views from end screens and playlists",1000,"November 115"]];
+$('#heroTiles').innerHTML=g.map(([l,v,n],i)=>`<div class="tile"><span>${l}</span><b>${i<3?'above ':''}<span data-to="${v}">0</span>${i==3?'+':''}</b><span>${n}</span></div>`).join('');
+io.observe($('#heroTiles'));
+/* response bars */
+const hero=[["October",740,1352],["November",269,1440]];
+$('#respBars').innerHTML='<div class="legend"><span><i style="background:var(--grad)"></i>dMAT</span><span><i style="background:var(--bar)"></i>Other videos</span></div>'+hero.map(([m,d,o])=>`<div><div class="lab"><span>${m}</span><b>${fmt(d+o)} views a day</b></div><div class="stack-bar"><div class="seg d" tabindex="0" data-w="${d/2100*100}" data-tip="<b>${m}: dMAT videos</b><br>${fmt(d)} views a day"></div><div class="seg o" tabindex="0" data-w="${o/2100*100}" data-tip="<b>${m}: other videos</b><br>${fmt(o)} views a day"></div></div></div>`).join('');
+/* December plan data: day, short title, full title, status, reason */
+const P=[
+[2,"Polimi: what's still open","Politecnico di Milano 2027: Early Bird closed, what is still open?","in","Timely: Early Bird applicants can submit the scholarship form until 15 December. The November Polimi video had the best subscriber conversion of any upload."],
+[4,"Denmark update","Denmark cut the job-search permit from 3 years to 1","chk","Builds on the 14 October Denmark video. Worth making if the script adds the new family and transition rules."],
+[6,"dMAT preparation podcast","dMAT exam preparation walkthrough with Maven's trainer (15–20 min)","add","Matches students' top searches five weeks before the 16 January exam, and answers LeapScholar's 29 November dMAT video."],
+[7,"Who Asia is NOT for","Who Asia is NOT for in 2027","in","Honest \"who should not\" videos are among the strongest formats in this space."],
+[9,"UK funds rule","UK student visa funds rule rose on 30 November","in","New figures apply now. Framed around refusals, which get the channel's strongest click-through."],
+[11,"UK 5% refusal limit","UK's 5% visa refusal limit: why universities are withdrawing offers","chg","Changed from \"UK universities rated red\": individual ratings aren't published yet, so this angle can be delivered now."],
+[14,"Canada 150,000 cap","Canada plans 150,000 new students in 2027","in","Keep the figure national and cover what it means for Master's students."],
+[16,"Recommendation letters","Your professor's recommendation letter could sink your Master's application","in","Timely for application season. The last letter-of-recommendation video was in 2022."],
+[18,"US F-1 court ruling","US court strikes down the F-1 stay-limit rule: what it means for Fall 2027","chg","Changed from the \"safe\" university video, whose title is already live (6 October). The US is otherwise missing from December."],
+[20,"dMAT final checklist","dMAT January: registration closes 4 January, final checklist","add","October's registration Short was the channel's most-viewed video. Focus on final steps, not dates already covered."],
+[21,"Dubai: UK degree","Study in Dubai 2027: a UK degree without the UK visa","in","Dubai jobs and programmes are drawing strong views on competitor channels."],
+[23,"Top 5 Europe jobs: stay","Top 5 Europe for jobs after a Master's: how long you can stay","chk","Builds on November's strongest video. Worth making if the script adds a new angle."],
+[25,"South Korea jobs","Top 5 jobs in South Korea for Indian graduates","in","Christmas Day: please confirm the release. The 1-in-3 figure covers all international graduates."],
+[28,"Cheapest Europe: ROI","Top 5 cheapest countries in Europe for Indian students","chk","Builds on the 4 November video. Frame it on return on investment, once the Hungary and Lithuania figures are in."],
+[30,"Low CGPA myths","Your low CGPA is not automatically a no","in","Already built and evergreen."]];
+const ST={in:["As planned","c-in"],add:["Suggested addition","c-add"],chk:["Follow-up opportunity","c-chk"],chg:["Changed","c-chg"]};
+const showDetail=i=>{const x=P[i];$('#detail').innerHTML=`<b>${x[0]} December · ${esc(x[2])}</b><br><span class="note" style="font-style:normal;font-weight:600">${ST[x[3]][0]}</span> · ${esc(x[4])}`};
+/* calendar: December 2026 starts on a Tuesday */
+const days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+let html=days.map(d=>`<div class="dh">${d}</div>`).join('')+'<div class="day empty"></div>';
+for(let d=1;d<=31;d++){const dow=(d)%7;const sun=((d+1)%7==0);const vids=P.map((x,i)=>[x,i]).filter(([x])=>x[0]==d);
+html+=`<div class="day ${sun?'sun':''} ${vids.length?'':'none'}"><span class="dn2">${days[(d)%7]} ${d}</span><div class="list">${vids.map(([x,i])=>`<button type="button" class="chip ${ST[x[3]][1]}" data-i="${i}" data-s="${x[3]}" data-tip="<b>${esc(x[2])}</b><br>${ST[x[3]][0]}: ${esc(x[4])}">${esc(x[1])}</button>`).join('')}${d==25?'<span class="note">Christmas</span>':''}</div></div>`}
+html+='<div class="day empty"></div><div class="day empty"></div><div class="day empty"></div>';
+$('#cal').innerHTML=html;
+for(const c of $$('.chip'))c.addEventListener('click',()=>showDetail(+c.dataset.i));
+showDetail(2);
+/* highlight chips */
+const ch=[["all","All 15"],["add","Suggested additions (2)"],["chg","Changed (2)"],["chk","Follow-up opportunities (3)"],["in","As planned (8)"]];
+$('#chips').innerHTML=ch.map(([k,l],i)=>`<button type="button" data-f="${k}" aria-pressed="${i==0}">${l}</button>`).join('');
+for(const b of $$('[data-f]'))b.addEventListener('click',()=>{for(const x of $$('[data-f]'))x.setAttribute('aria-pressed',x===b);const f=b.dataset.f;$('#cal').classList.toggle('dim',f!='all');for(const c of $$('.chip'))c.classList.toggle('hit',c.dataset.s==f)});
+/* table */
+$('#plan').innerHTML='<thead><tr><th>Date</th><th>Video</th><th>Status</th><th>Why</th></tr></thead><tbody>'+P.map(x=>{const dt=new Date(2026,11,x[0]);return `<tr><td style="white-space:nowrap">${days[(dt.getDay()+6)%7]} ${x[0]} Dec</td><td>${esc(x[2])}</td><td><span class="tag ${ST[x[3]][1]}">${ST[x[3]][0]}</span></td><td>${esc(x[4])}</td></tr>`}).join('')+'</tbody>';
+/* key changes */
+const C=[
+["Added","Two dMAT Sundays: 6 and 20 December","December is the preparation window for the 16 January exam, students now search for \"dmat exam preparation\", and LeapScholar and YMGrad have started publishing it. Two Sundays keep the weekday schedule intact."],
+["Added","A dMAT Shorts countdown, plus Erasmus Mundus Shorts","Shorts drove 8% of views but rarely sent viewers on. Each new Short links to a long video. Most Erasmus Mundus programmes close between 10 and 27 January."],
+["Changed","11 December: UK 5% refusal limit","The original \"UK universities rated red\" can't be delivered yet, because individual ratings haven't been published. The refusal-limit angle uses the same UK topic."],
+["Changed","18 December: US F-1 court ruling","A video titled \"Why 'Safe' Universities Might Be Your Riskiest Application\" is already live (6 October). The US ruling of 16 November is new, and the US was otherwise missing."],
+["Follow-up","Denmark, Top 5 Europe jobs, Cheapest Europe","These build on earlier videos. They are worth making if each script adds something new: the family rules, how long you can stay, and return on investment."],
+["Re-angled","UK funds, Canada and South Korea","UK funds framed around refusals (the best click-through format), Canada on what the cap means for Master's students, and South Korea's 1-in-3 figure worded for all nationalities."],
+["Moved","Your Psychology Master's idea, to January","It is close to the 8 October video \"Want to Be a Therapist in Europe?\", and December's slots are best kept for topics with December and January deadlines."],
+["Kept","Monday, Wednesday and Friday schedule","Every agreed video stays on its date. 25 December falls on Christmas Day, so please confirm that release."],
+["New habit","Linking every video to the next one","End screens, playlists and related Shorts sent fewer than 140 views in November. This costs no new videos and targets the biggest weakness."]];
+$('#changes').innerHTML=C.map(([w,t,y])=>`<div class="card change reveal"><div class="what">${w}</div><h3>${esc(t)}</h3><div class="why">${esc(y)}</div></div>`).join('');
+/* KPIs */
+const k=[["Views per day",1709,0,"2,092","−18.3%","dn"],["Watch hours per day",21.67,2,"21.65","+0.1%","up"],["Net subscribers",70,0,"133","−47.4%","dn"],["Thumbnail click-through %",4.5,1,"4.9%","−0.4 pts","dn"]];
+$('#kpis').innerHTML=k.map(([l,n,d,o,c,cl])=>`<div class="card kpi reveal"><span class="k">${l}, November</span><b data-to="${n}" data-dec="${d}">0</b><span class="k">October ${o} </span><span class="chg ${cl}">${c}</span></div>`).join('');
+/* paired bars */
+const pair=(label,a,b,max,cls,sa,sb,t)=>`<div class="row" tabindex="0" data-tip="${t}"><span>${label}</span><div class="tracks"><div class="track"><div class="fill" data-w="${Math.max(a/max*100,.8)}"></div></div><div class="track"><div class="fill ${cls}" data-w="${Math.max(b/max*100,.8)}"></div></div></div><span class="num">${sa}<br>${sb}</span></div>`;
+const t=[["YouTube search",30873,22424],["Browse features",22279,18656],["Shorts feed",4108,3903],["External",2412,1748],["Suggested videos",1845,2159],["Notifications",457,243],["Playlists",94,89],["End screens",15,26],["Related Shorts",15,23]];
+$('#traffic').innerHTML=t.map(([l,a,b])=>pair(l,a,b,30873,'r',fmt(a),fmt(b),`<b>${l}</b><br>October ${fmt(a)} → November ${fmt(b)}<br>${pct(a,b)}`)).join('');
+const c=[["Scholarships",7.4,6.5],["All long videos",4.7,4.3],["dMAT",4.6,3.4]];
+$('#ctr').innerHTML=c.map(([l,a,b])=>pair(l,a,b,8,'g',a+'%',b+'%',`<b>${l}</b><br>Click-through: October ${a}% → November ${b}%`)).join('');
+/* search clusters */
+const s=[["dMAT, APS, German process",45,26],["Scholarships",19,19],["Other countries (Poland, Taiwan…)",11,18],["German universities by name",7,10],["USA",7,2],["Canada and Australia",2,6],["UK",2,5],["Other",7,13]];
+const drawClusters=m=>{$('#clusters').innerHTML=s.map(([l,o,n])=>{const v=m?n:o;return `<div class="row" tabindex="0" data-tip="<b>${l}</b><br>October ${o}% · November ${n}%"><span>${l}</span><div class="track tall"><div class="fill ${/dMAT|Scholar|German/.test(l)?'g':''}" data-w="${v/46*100}"></div></div><span class="num">${v}%</span></div>`}).join('');later($('#clusters'))};
+for(const b of $$('[data-m]'))b.addEventListener('click',()=>{for(const x of $$('[data-m]'))x.setAttribute('aria-pressed',x===b);drawClusters(+b.dataset.m)});
+drawClusters(1);
+/* timeline */
+const tl=[["12 Oct","September results out",0,"Results for the 26 September exam were released. 'dmat result' searches drove October's dMAT views."],["28 Oct","Registration opens",0,"Registration opened for the January and March 2027 exams. Maven's registration Short became October's most-viewed video."],["6 Dec","Maven podcast",1,"Suggested: a 15–20 minute exam preparation podcast with Maven's dMAT trainer, five weeks before the exam."],["20 Dec","Maven checklist",1,"Suggested: a final checklist two weeks before registration closes, backed by a Shorts countdown."],["4 Jan","Registration closes",1,"Last day to register for the 16 January exam."],["16 Jan","January exam",1,"The January exam. Results are due on 8 February."],["13 Mar","March exam",0,"The last safe slot for Summer 2028. Registration closes on 1 March."]];
+$('#timeline').innerHTML=tl.map(([d,l,h],i)=>`<button type="button" class="ev ${h?'hot':''}" data-i="${i}" aria-pressed="false"><div class="dot"></div><b>${d}</b><span>${l}</span></button>`).join('');
+const pick=i=>{for(const e of $$('.ev'))e.setAttribute('aria-pressed',e.dataset.i==i);$('#evbox').innerHTML=`<b>${tl[i][0]} · ${tl[i][1]}</b><br>${tl[i][3]}`};
+for(const e of $$('.ev')){e.addEventListener('click',()=>pick(e.dataset.i));e.addEventListener('mouseenter',()=>pick(e.dataset.i))}
+pick(2);
+/* competitors: size-adjusted measures */
+const R=[["Murrad on Run",447,940,8,2000],["Maven Consulting Services",23.8,51.2,29,100],["Yash Mittra (YMGrad)",401,1530,77,2000],["LeapScholar",262,1480,39,1000],["MiM Essay",288,80,19,null]];
+const M={
+conv:["New subscribers per 1,000 views, last 30 days",x=>x[4]?x[4]/(x[2]*1000)*1000:null,v=>v.toFixed(1),"Social Blade rounds subscriber gains (to the nearest thousand for large channels), so these rates are approximate. MiM Essay's gain was not reported."],
+pace:["Uploads in the last 30 days, Shorts included",x=>x[3],v=>Math.round(v),"Maven publishes more often than every competitor except YMGrad."],
+reach:["Monthly views per subscriber",x=>x[2]/x[1],v=>v.toFixed(1),"How many views each subscriber's worth of audience brings in a month. Maven is level with Murrad on Run; LeapScholar's figure is lifted by a 7.7M-view promotional video."]};
+const drawRivals=m=>{const [title,fn,f,note]=M[m];const vals=R.map(fn),max=Math.max(...vals.filter(v=>v!=null));$('#rivalTitle').textContent=title;$('#rivalNote').textContent=note;
+$('#rivalBars').innerHTML=R.map((x,i)=>{const v=vals[i],me=x[0].startsWith('Maven');return `<div class="row" tabindex="0" data-tip="<b>${x[0]}</b><br>${x[1]}K subscribers · ${x[2]>=1000?(x[2]/1000).toFixed(2)+'M':x[2]+'K'} views in 30 days · ${x[3]} uploads"><span style="${me?'font-weight:700':''}">${x[0]}</span><div class="track tall"><div class="fill ${me?'g':'r'}" style="${me?'':'opacity:.5'}" data-w="${v==null?0:Math.max(v/max*100,1)}"></div></div><span class="num">${v==null?'n/a':f(v)}</span></div>`}).join('');later($('#rivalBars'))};
+for(const b of $$('[data-c]'))b.addEventListener('click',()=>{for(const x of $$('[data-c]'))x.setAttribute('aria-pressed',x===b);drawRivals(b.dataset.c)});
+drawRivals('conv');
+const T=[["Yash Mittra (YMGrad)","https://www.youtube.com/@yashmittraymgrad","401K","1.53M","~2K","77"],["LeapScholar","https://www.youtube.com/@LeapScholar","262K","1.48M","~1K","39"],["Murrad on Run","https://www.youtube.com/@murradonrun","447K","940K","~2K","8"],["MiM Essay","https://www.youtube.com/@MiMEssay","288K","~80K","n/a","~19"],["Maven Consulting Services","https://www.youtube.com/@mavenconsultingservices","23.8K","51K","~100","29"]];
+$('#rivalTable').innerHTML='<thead><tr><th>Channel</th><th class="n">Subscribers</th><th class="n">Views</th><th class="n">New subscribers</th><th class="n">Uploads</th></tr></thead><tbody>'+T.map(x=>`<tr><td><a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a></td><td class="n">${x[2]}</td><td class="n">${x[3]}</td><td class="n">${x[4]}</td><td class="n">${x[5]}</td></tr>`).join('')+'</tbody>';
+/* checklist */
+for(const li of $$('#actions li')){const tg=()=>li.classList.toggle('done');li.addEventListener('click',tg);li.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();tg()}})}
+/* reveal on scroll */
+for(const el of $$('.reveal, #traffic, #ctr, #kpis, #respBars'))io.observe(el);
+/* menu highlight */
+const links=$$('nav.menu a'),secs=links.map(a=>$(a.getAttribute('href')));
+const so=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,j)=>a.classList.toggle('on',j==i))}},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(x=>so.observe(x));
+}
+</script>
+</body>
+</html>
